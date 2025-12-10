@@ -1,0 +1,51 @@
+# Environment
+.env
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Models
+models/
+*.pt
+*.pth
+*.bin
+
+# Data
+data/
+*.csv
+*.json
+!examples/*.json
+
+# Reports
+reports/
+*.pdf
+*.html
